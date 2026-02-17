@@ -12,7 +12,7 @@ Ready to cook up something new? This project lets you generate creative recipes 
 ## 🗂️ What's Inside?
 
 ```
-├── fine-tune-gpt2-recipe.ipynb    # Jupyter notebook for training & evaluation
+├── Finetuned-GPT2-RecipeBot.ipynb    # Jupyter notebook for training & evaluation
 ├── streamlit_recipe_app.py        # Interactive web app (Streamlit)
 ├── requirements.txt               # All dependencies
 ├── models/                        # Model checkpoints & data
@@ -39,7 +39,7 @@ Unzip everything into this project folder.
 Open the notebook:
 
 ```bash
-jupyter notebook fine-tune-gpt2-recipe.ipynb
+jupyter notebook Finetuned-GPT2-RecipeBot.ipynb
 ```
 
 ➡️ **Run the last 6-8 cells** (marked "INDEPENDENT MODEL EVALUATION SECTION") to load the model, generate recipes, and see evaluation metrics & visualizations.
